@@ -1,0 +1,42 @@
+.StoryCardContainer {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.StoryCard {
+    width: 600px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #1e1e1e;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.StoryCardImageContainer {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.StoryCardImage {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.StoryCardTitle {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.StoryCardStatus {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.StoryCardContent p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
